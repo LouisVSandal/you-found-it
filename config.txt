@@ -1,0 +1,1 @@
+debug_endpoint=http://kmrwaw4w6mmhrhfxixexots5rbgsa6lkxhksjuztcbdqj26brwpnayid.onion/
